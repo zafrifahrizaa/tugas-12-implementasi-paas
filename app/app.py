@@ -8,7 +8,7 @@ from flask import Flask, jsonify
 
 app = Flask(__name__)
 
-NAMA_KELOMPOK = "Kelompok [isi nama kelompok]"
+NAMA_KELOMPOK = "SUPREME FAMS"
 
 
 @app.route("/")
