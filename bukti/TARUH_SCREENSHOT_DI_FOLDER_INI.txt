@@ -1,0 +1,1 @@
+Simpan screenshot aplikasi live, endpoint /health, dan dashboard Render di folder ini.\n
